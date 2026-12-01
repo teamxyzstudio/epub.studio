@@ -800,6 +800,36 @@ re-recorded); "epub drop caps / first letter huge or missing" (seen in
 passing on InDesign community this run while verifying selection threads —
 recurrence NOT yet established, verify before writing).
 
+Mode B record (2026-12-01): "password protect epub" written →
+/blog/password-protect-epub (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run — 37/38/39 shipped;
+36 (icloud for kindle) egress-gated: all-platform-claims post,
+www.amazon.com + support.apple.com + www.barnesandnoble.com CONNECT 000 via
+curl this run; landing lane checked first per dispatch (Dec pace 1, landing
+count 0) but no concrete Dec landing row exists — schedule says "next
+locale + quarterly-refresh supply": next-locale decision needs es GSC data
+(not a publishable page), refresh rows are not landing-add pages, djvu a
+pdf still tool-gated (no djvu slug in tools.js, re-verified), es rows
+engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). The 2026-11-15 "epub drop caps" backup dedup-FAILED this
+run: /blog/ebook-chapter-openings (live 2026-05-04) owns drop caps in its
+title, two h2s and an FAQ — enrichment only, never a new URL. Fresh mine
+instead: author-side "can I lock my EPUB" question, recurrence
+WebSearch-verified (MobileRead zip-password thread, Adobe InDesign
+community ×3, old IDPF guidance; SERP owned by DRM-vendor marketing = the
+information gap). Both lock shapes built and refused live this run —
+whole-archive and chapters-only ZipCrypto — validator + epub-to-pdf errors
+quoted, JSZip "Encrypted zip are not supported" quoted, byte-38 ciphertext
+od-verified; w3c epub33 OCF passages + readium LCP passphrase passage
+fetched and cited. Backups recorded: "epub highlights lost after replacing
+a book" (recurrence seen this run — Kobo re-import-as-new-book threads,
+Kindle Jan 2026 sideload-edit thread; mechanism is device-side annotation
+stores, egress-gated on kobo/amazon help pages and untestable without a
+device — partial in-repo proof only: an EPUB carries no annotations;
+re-verify before writing); "ebook cover size" (store-dimension claims
+still egress-gated — amazon/B&N re-verified blocked this run; kobolabs
+passage fetchable — partial proof only, re-recorded).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
