@@ -830,6 +830,35 @@ re-verify before writing); "ebook cover size" (store-dimension claims
 still egress-gated — amazon/B&N re-verified blocked this run; kobolabs
 passage fetchable — partial proof only, re-recorded).
 
+Mode B record (2026-12-02): "epub to audiobook" written →
+/blog/epub-to-audiobook (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+(icloud for kindle) egress-gated again: amazon.com + support.apple.com
+CONNECT 000 via curl; landing lane checked first per dispatch (Dec 2 pace
+1, count 0) but no concrete Dec landing row — next-locale decision still
+needs es GSC data, djvu a pdf still tool-gated (no djvu slug in tools.js),
+es rows engineering-lane/route-gated). Yesterday's two backups both still
+gated and re-recorded: "epub highlights lost after replacing a book"
+(kobo/amazon help egress-blocked, no device — help.kobo.com 000 this run);
+"ebook cover size" (amazon/B&N store-dimension claims still unfetchable).
+Fresh mine: scope:audiobook cluster ~1,040/mo unowned; recurrence =
+r/selfhosted tool thread (2023, 213 upvotes) + MobileRead thread surfaced
+in search (host blocked, named not linked) + live GitHub/PyPI ecosystem;
+SERP all TTS-vendor marketing — mechanism post is the gap. Ownership split
+recorded vs tool-backlog's future Listen mode (this URL = informational
+produce-a-file routes; listen-now phrasings stay with /epub-reader if that
+mode ever ships). Backups recorded this pass: kindle-locations cluster
+("what does loc in kindle mean" 1,300 + variants ≈6k/mo, kd 16–25) —
+dedup-FAILED: /blog/why-page-numbers-dont-exist-in-epub owns the mechanism
+(dedicated h2, 128-byte chunking, verbatim "What is a Kindle location,
+exactly?" FAQ) — enrichment of that URL only, never a new post; "ebook
+file types / ebook file formats" (~1,100/mo combined) — overlap-risk vs
+epub-vs-pdf-vs-mobi + kindle-file-format + /epub-format-guide pillar,
+information-gain case unproven, check hard before ever writing. Rejected
+on policy this pass: "epub .pub" 480/mo (navigational for a piracy site)
+and "the editor is the authors extra epub" 320/mo (web-novel download
+query) — never target.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
