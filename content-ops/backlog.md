@@ -859,6 +859,36 @@ on policy this pass: "epub .pub" 480/mo (navigational for a piracy site)
 and "the editor is the authors extra epub" 320/mo (web-novel download
 query) — never target.
 
+Mode B record (2026-12-03): "epub unique identifier" written →
+/blog/epub-unique-identifier (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+icloud-for-kindle egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com CONNECT 000 via curl; landing lane checked first per
+dispatch (Dec 3, landing pace 1, count 0) but no concrete Dec landing row —
+next-locale needs es GSC data, djvu a pdf still tool-gated (no djvu slug in
+tools.js), es rows engineering-lane/route-gated). Standing backups both
+still gated and re-recorded: "epub highlights lost after replacing a book"
+(help.kobo.com 000 re-verified this run, no device); "ebook cover size"
+(amazon/B&N store-dimension claims still unfetchable). First fresh pick
+"epub is one big file / no chapters" (decade of MobileRead one-html-file +
+Calibre detect-chapters threads surfaced this run) dedup-FAILED pre-write:
+/blog/epub-page-breaks owns the single-file mechanism, the
+onefile/splitbook demo, the Kobo 10 MB claim, the splitter's one-part
+honest edge and the "can I split one big content file" FAQ — enrichment of
+that URL only, never a new post. Second pick taken: identifier/identity
+family (absent from keywords.csv feeds, unowned in map, dedup per adopted
+process BEFORE artifacts). Recurrence: MobileRead same-identifier
+bookmark/replacement + 2014 identical-dc:identifier overwrite threads;
+2020 Calibre→Kobo overwrite threads honestly attributed to
+filename-template collisions, not identifiers — distinction kept in the
+post. Proven this run: one manuscript converted twice live = two
+urn:uuids two seconds apart; a deliberately different book carrying
+specimen.epub's exact identifier passes the live validator (screenshot) —
+single-file-check honesty; editor-never-touches-identifier and
+dtb:uid-same-variable both code-verified. w3c epub33 identifier passages
+fetched and quoted. No new backups this pass — the one-big-file and
+drop-caps candidates are both now firmly dedup-dead, stop re-recording.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
