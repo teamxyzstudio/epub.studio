@@ -889,6 +889,31 @@ dtb:uid-same-variable both code-verified. w3c epub33 identifier passages
 fetched and quoted. No new backups this pass — the one-big-file and
 drop-caps candidates are both now firmly dedup-dead, stop re-recording.
 
+Mode B record (2026-12-04): "epub image formats" written →
+/blog/epub-image-formats (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+icloud-for-kindle egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com + help.kobo.com all CONNECT 000 via curl; landing
+lane checked first per dispatch (Dec 4, landing pace 1, count 0) but no
+concrete Dec landing row — next-locale needs es GSC data, djvu a pdf still
+tool-gated (no djvu slug in tools.js), es rows engineering-lane/route-gated
+(src/pages/es/ holds only [slug].astro, re-verified)). Standing backups
+both still gated and re-recorded: "epub highlights lost after replacing a
+book" (help.kobo.com 000 re-verified, no device); "ebook cover size"
+(amazon/B&N store-dimension claims still unfetchable). This pick: the
+jpg-or-png / does-epub-support-webp family — absent from keywords.csv
+feeds, unowned in map; scope split vs epub-images-blurry (quality),
+epub-images-not-showing (symptom) and reduce-epub-file-size (workflow)
+recorded in the map row. Five-format gallery.epub built and driven through
+four live tools this run; epub-to-pdf's silent WebP/SVG drop and the
+compressor's JPEG-bytes-under-.png-name finding both disclosed in the post
+(ENGINEERING NOTE in the map row). Backups recorded this pass: "epub media
+overlays / read-along" (recurrence weak — one 2017 Adobe thread + a dead
+plugin; no tool fit, our pipeline produces no audio — only write with a
+genuinely distinct angle); "ebook back-of-book index" (recurrence NOT yet
+established — seen only in passing while mining; verify on MobileRead +
+InDesign community before ever writing).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
