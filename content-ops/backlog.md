@@ -914,6 +914,32 @@ genuinely distinct angle); "ebook back-of-book index" (recurrence NOT yet
 established — seen only in passing while mining; verify on MobileRead +
 InDesign community before ever writing).
 
+Mode B record (2026-12-05): "superscript in epub" written →
+/blog/superscript-in-epub (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+icloud-for-kindle egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com CONNECT 000 via curl; landing lane checked first per
+dispatch (Dec 5, landing pace 2, count 0) but no concrete Dec landing row —
+next-locale needs es GSC data, djvu a pdf still tool-gated (no djvu slug in
+tools.js, re-verified), es rows engineering-lane/route-gated (src/pages/es/
+holds only [slug].astro, re-verified)). Standing backups both still gated
+and re-recorded: "epub highlights lost after replacing a book"
+(help.kobo.com 000 re-verified, no device); "ebook cover size" (amazon/B&N
+store-dimension claims still unfetchable). This pick: superscript/subscript
+formatting-loss family, unowned (scope split vs epub-footnotes /
+math-in-epub / epub-italics-lost recorded in the map row); recurrence
+WebSearch-verified across Adobe InDesign community, MobileRead ×4, Calibre
+Launchpad 758667, Literature & Latte, CreativePro. Dual-encoding fixture
+proven through four live tools; line-box harness measured in Chromium 158
+(env version verified before citing; Georgia absent — claim written as
+serif). Backup recorded this pass: "ebook cover stretched/distorted"
+(recurrence seen this run — MobileRead threads incl. the Calibre 0.6.54
+aspect-ratio default change and SVG-wrapper dimension mismatches, Adobe
+InDesign image-distortion threads; cover cluster is crowded — needs a
+scope split vs cover-not-showing / cover-shows-twice / add-cover AND
+overlaps the egress-gated ebook-cover-size row — resolve both before it
+can be a URL).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
