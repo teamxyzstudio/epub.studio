@@ -940,6 +940,34 @@ scope split vs cover-not-showing / cover-shows-twice / add-cover AND
 overlaps the egress-gated ebook-cover-size row — resolve both before it
 can be a URL).
 
+Mode B record (2026-12-07): "epub widows and orphans" written →
+/blog/epub-widows-and-orphans (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+icloud-for-kindle egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com + help.kobo.com all CONNECT 000 via curl; landing
+lane checked first per dispatch (Dec 7, landing pace 2, count 0) but no
+concrete Dec landing row — next-locale needs es GSC data, djvu a pdf still
+tool-gated (no djvu slug in tools.js, re-verified), es rows
+engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). Standing backups both still gated and re-recorded: "epub
+highlights lost after replacing a book" (help.kobo.com 000 re-verified, no
+device); "ebook cover size" (amazon/B&N store-dimension claims still
+unfetchable). This pick: the widow/orphan stop-short-page family — absent
+from keyword-research feeds, unowned in map (all corpus widow/orphan hits
+were the 'orphaned stylesheet' phrasing); scope split vs epub-page-breaks
+(chapter/file breaks) and epub-blank-pages (fully empty pages) recorded in
+the map row. Recurrence: Adobe InDesign community keep-options-don't-export
+thread + MobileRead Kobo threads 2013–2024. Three-policy fixture measured
+in the paged harness, widows:4 book split 2+2 by live /epub-to-pdf against
+its own declared policy, Style Studio relink removing the locks verified
+end-to-end. Backup recorded this pass: "audio and video in epub" (embedded
+media not playing — recurrence verified this run: Adobe community ×4 incl.
+video-audio-does-not-play-on-epub-file-export + MobileRead
+Kobo-no-embedded-media thread; scope split vs epub-to-audiobook (TTS
+produce-a-file) and the weak media-overlays note of 12-04 required before
+writing; ffmpeg-built fixtures + live tool runs would be the in-repo proof
+— device playback claims stay egress-gated).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
