@@ -968,6 +968,34 @@ produce-a-file) and the weak media-overlays note of 12-04 required before
 writing; ffmpeg-built fixtures + live tool runs would be the in-repo proof
 — device playback claims stay egress-gated).
 
+Mode B record (2026-12-08): "audio and video in epub" written →
+/blog/audio-and-video-in-epub (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified — 36
+icloud-for-kindle egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com + help.kobo.com all CONNECT 000 via curl; landing
+lane checked first per dispatch (Dec 8, landing pace 2, count 0) but no
+concrete Dec landing row — next-locale needs es GSC data, djvu a pdf still
+tool-gated (no djvu slug in tools.js, re-verified), es rows
+engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). The 12-07 backup taken with both pre-conditions resolved:
+scope split recorded (epub-to-audiobook owns TTS produce-a-file, Media
+Overlays named as separate machinery in one paragraph per the 12-04
+weak-recurrence note, this URL owns playback media embedded in chapters);
+recurrence re-verified this run on Adobe InDesign community (×4 threads)
+and MobileRead. ffmpeg-built MP3+H.264 fixtures in a hand-built
+mediabook.epub; Chromium 158 playback probes; live epub-to-pdf flattening
+run; live html-to-epub iframe-strip + starving-player run; live validator
+passing both books — all first-hand, 4 screenshots; w3c epub33 +
+kobolabs/epub-spec passages fetched and quoted. Standing backups still
+gated and re-recorded: "epub highlights lost after replacing a book"
+(help.kobo.com 000 re-verified, no device); "ebook cover size" (amazon/B&N
+store-dimension claims still unfetchable). New backup recorded this pass:
+"epub table of contents not clickable / nav vs NCX confusion" — seen while
+mining the Adobe threads, but dedup-risky vs
+/blog/epub-table-of-contents-problems (symptom table) and
+/blog/epub-nested-table-of-contents — scope check hard before ever
+writing.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
