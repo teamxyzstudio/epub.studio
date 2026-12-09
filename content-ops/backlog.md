@@ -996,6 +996,33 @@ mining the Adobe threads, but dedup-risky vs
 /blog/epub-nested-table-of-contents — scope check hard before ever
 writing.
 
+Mode B record (2026-12-09): "extract images from epub" written →
+/blog/extract-images-from-epub (full gate/evidence record in
+keyword-map.csv; every assigned Dec row 36–39 shipped or gated this run,
+re-verified — 37/38/39 shipped; 36 icloud-for-kindle egress-gated again:
+www.amazon.com + support.apple.com + www.barnesandnoble.com + help.kobo.com
+all CONNECT 000 via curl this run; landing lane checked first per dispatch
+(Dec 9, landing pace 3, count 0) but no concrete Dec landing row —
+next-locale needs es GSC data, djvu a pdf still tool-gated (no djvu slug in
+tools.js, re-verified), es rows engineering-lane/route-gated (src/pages/es/
+holds only [slug].astro, re-verified)). Fresh mine: extraction family
+absent from keywords.csv feeds (transactional pair:epub-to-image stays
+monitor lane); recurrence verified via MobileRead cover-extraction threads,
+the ExifTool forum and the single-purpose tool ecosystem (epub-extract-jpeg,
+epub2zip, ebooklib gists, File Juicer, uncover). Scope split recorded:
+convert-epub-to-html owns markup/text reuse, epub-downloaded-as-zip owns
+the label triage, epub-image-formats owns format support — this URL owns
+getting the pictures out, byte-identical. ffmpeg-built plates → live
+/cbz-to-epub book → rename/unzip/cmp byte-identity demo → live
+/epub-to-docx images-dropped counter-demo, all first-hand, 2 screenshots;
+w3c epub33 unzip passage + epub2zip README fetched and quoted. Standing
+backups still gated and re-recorded: "epub highlights lost after replacing
+a book" (help.kobo.com 000 re-verified, no device); "ebook cover size"
+(amazon/B&N store-dimension claims still unfetchable). The 12-08
+"toc not clickable / nav vs NCX" backup remains dedup-risky vs
+/blog/epub-table-of-contents-problems + /blog/epub-nested-table-of-contents
+— scope check hard before ever writing.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
