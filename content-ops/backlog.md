@@ -1023,6 +1023,36 @@ a book" (help.kobo.com 000 re-verified, no device); "ebook cover size"
 /blog/epub-table-of-contents-problems + /blog/epub-nested-table-of-contents
 — scope check hard before ever writing.
 
+Mode B record (2026-12-10): "ebook index" written → /blog/ebook-index (full
+gate/evidence record in keyword-map.csv; every assigned Dec row 36–39 shipped
+or gated this run, re-verified — 37/38/39 shipped; 36 icloud-for-kindle
+egress-gated again: www.amazon.com + support.apple.com +
+www.barnesandnoble.com + help.kobo.com all CONNECT 403 this run; landing
+lane checked first per dispatch (Dec 10, landing pace 3, count 0) but no
+concrete Dec landing row — next-locale needs es GSC data, djvu a pdf still
+tool-gated (no djvu slug in tools.js, re-verified), es rows
+engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). Fresh mine: back-of-book index family absent from
+keywords.csv feeds (the "index of epub books" rows are download-directory
+intent — left alone); recurrence WebSearch-verified on MobileRead (print
+index useless once reflowable, link-by-link manual indexes, pageList
+ignored by readers) + Adobe InDesign community (index links survive PDF
+export, die in EPUB) + ALLi/Reedsy/Kindlepreneur guides. First-pick "drop
+caps" dedup-FAILED pre-write this run: owned by /blog/ebook-chapter-openings
+(map notes name drop caps / first-line indents) — enrichment only, never a
+new URL. Scope splits recorded: why-page-numbers keeps the no-pages
+mechanism + kindle locations, epub-links-not-working keeps broken-link
+repair, this URL owns the index apparatus. Honest own-tool finding shipped:
+/html-to-epub splits at h1 but leaves bare-fragment hrefs unrewritten, so a
+single-file manuscript's index links all die (engineering note: rewriting
+fragment hrefs to follow their id across the split would fix it). Backups
+recorded: "ebook front matter order" (what goes where in an ebook, spine +
+landmarks angle — recurrence NOT yet verified, check r/selfpublish +
+MobileRead before writing; dedup-check vs epub-opens-at-wrong-page's
+start-position scope first); standing gated: "epub highlights lost after
+replacing a book" (help.kobo.com still CONNECT 403 this run, no device);
+"ebook cover size" (amazon/B&N store-dimension claims still unfetchable).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
