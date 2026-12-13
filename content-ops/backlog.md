@@ -1053,6 +1053,37 @@ start-position scope first); standing gated: "epub highlights lost after
 replacing a book" (help.kobo.com still CONNECT 403 this run, no device);
 "ebook cover size" (amazon/B&N store-dimension claims still unfetchable).
 
+Mode B record (2026-12-13): "ebook front matter" written →
+/blog/ebook-front-matter (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com + help.kobo.com + www.barnesandnoble.com all CONNECT 403
+this run; landing lane checked first per dispatch (Dec 13, landing pace 3,
+count 0) but no concrete Dec landing row — next-locale needs es GSC data,
+djvu a pdf still tool-gated (no djvu slug in tools.js, re-verified), es rows
+engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). The 12-10 "ebook front matter order" backup taken with both
+pre-conditions resolved: recurrence verified this run (MobileRead ordering +
+title-page-redundancy threads; Standard Ebooks structure chapter — its
+source repo fetchable via raw.githubusercontent while standardebooks.org
+itself is egress-blocked; KDP/Pressbooks surfaced but blocked, so no
+KDP/Chicago claims made) and the dedup risk resolved by scope:
+epub-opens-at-wrong-page keeps the start-position pin, what-is-inside-an-epub
+keeps package anatomy, this URL owns which sections / what order / what
+ebooks drop. frontbook.epub + manuscript.docx hand-built fixtures, three
+live tool runs (validator pass, docx-to-epub front-matter-swept-into-
+chapter-001 demo, merge mid-book front-matter demo), three screenshots;
+spine + SSV passages and the SE manual quoted verbatim from fetched sources.
+Standing backups still gated and re-recorded: "epub highlights lost after
+replacing a book" (help.kobo.com CONNECT 403 re-verified this run, no
+device); "ebook cover size" (amazon/B&N store-dimension claims still
+unfetchable). The 12-08 "toc not clickable / nav vs NCX" backup remains
+dedup-risky vs /blog/epub-table-of-contents-problems +
+/blog/epub-nested-table-of-contents — scope check hard before ever writing.
+New caution recorded this pass: "ebook back matter order" is the sibling
+intent — likely enrichment of /blog/ebook-front-matter (its table and
+SE-manual framing already cover the partition), not a new URL.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
