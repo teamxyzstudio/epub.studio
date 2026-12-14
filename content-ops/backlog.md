@@ -1084,6 +1084,35 @@ New caution recorded this pass: "ebook back matter order" is the sibling
 intent — likely enrichment of /blog/ebook-front-matter (its table and
 SE-manual framing already cover the partition), not a new URL.
 
+Mode B record (2026-12-14): "epub accessibility" written →
+/blog/epub-accessibility (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com ENOTFOUND via WebFetch this run; landing lane checked
+first per dispatch (Dec 14, landing pace 4, count 0) but no concrete Dec
+landing row — next-locale needs es GSC data, djvu a pdf still tool-gated
+(no djvu slug in tools.js, re-verified), es rows engineering-lane/
+route-gated (src/pages/es/ holds only [slug].astro, re-verified)). Fresh
+mine: EAA-era accessibility-metadata confusion (ALLi article series +
+accessibility-act tag, KGL EAA FAQ, W3C publishing-CG threads); the
+accessibility family's head was unowned and the corpus had nothing on the
+five schema.org discoverability properties. w3.org is egress-blocked but
+both the a11y 1.1 spec and the EAA mapping note were fetched from their
+w3c/epub-specs sources via raw.githubusercontent and quoted verbatim.
+Honest own-tool findings shipped: write.js emits no accessibility
+metadata in any converted book (OPF quoted), validateEpub never reads
+schema:access* (said so in the post), /epub-metadata-editor preserves a
+hand-added block byte-identically (diff-verified, screenshot). Standing
+backups still gated and re-recorded: "epub highlights lost after
+replacing a book" (help.kobo.com unverifiable, no device); "ebook cover
+size" (amazon/B&N store-dimension claims still unfetchable). The
+"toc not clickable / nav vs NCX" backup remains dedup-risky vs
+/blog/epub-table-of-contents-problems + /blog/epub-nested-table-of-
+contents. New backup recorded this pass: "epub image captions" (figure/
+figcaption survival through conversion — recurrence NOT yet verified,
+check InDesign community + MobileRead before writing; dedup looks clear:
+no image post owns the caption layer).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
