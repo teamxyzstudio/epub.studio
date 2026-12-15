@@ -1113,6 +1113,36 @@ figcaption survival through conversion — recurrence NOT yet verified,
 check InDesign community + MobileRead before writing; dedup looks clear:
 no image post owns the caption layer).
 
+Mode B record (2026-12-15): "epub image captions" written →
+/blog/epub-image-captions (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com + www.barnesandnoble.com + help.kobo.com all CONNECT 403
+via proxy this run; landing lane checked first per dispatch (Dec 15, landing
+pace 4, count 0) but no concrete Dec landing row — next-locale needs es GSC
+data, djvu a pdf still tool-gated (no djvu slug in tools.js, re-verified),
+es rows engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). The 2026-12-14 image-captions backup taken with recurrence
+verified this run (Adobe InDesign community ×5 caption threads, CreativePro
+keep-captions threads, MobileRead May 2024) and dedup clear — no post owns
+the caption layer; scope split vs epub-alt-text (description layer) and the
+four image posts recorded in the map row. All first-hand: Word Caption style
+→ plain p through live /docx-to-epub (image byte-identical, pairing never
+forms); 480×620 plate stranding its caption at a 320×480 page boundary in
+Chromium 158 (img bottom 469.3/480, caption 35.7 px to next page) vs
+break-inside:avoid moving the figure whole; live /html-to-epub keeping
+figure/figcaption but stripping class styling and packing no image; live
+/epub-to-docx dropping the image while the caption survives as anonymous
+prose; +40 B hand repair validating live. Three engineering notes in the map
+row (STYLESHEET has no keep/figcaption rule; epubToDocx image branch's
+promised note never ships; no Caption style mapping). Standing backups still
+gated and re-recorded: "epub highlights lost after replacing a book"
+(help.kobo.com CONNECT 403 re-verified this run, no device); "ebook cover
+size" (amazon/B&N store-dimension claims still unfetchable). The
+"toc not clickable / nav vs NCX" backup remains dedup-risky vs
+/blog/epub-table-of-contents-problems + /blog/epub-nested-table-of-contents
+— scope check hard before ever writing.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
