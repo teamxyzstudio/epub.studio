@@ -1143,6 +1143,35 @@ size" (amazon/B&N store-dimension claims still unfetchable). The
 /blog/epub-table-of-contents-problems + /blog/epub-nested-table-of-contents
 — scope check hard before ever writing.
 
+Mode B record (2026-12-16): "ebook cover stretched" written →
+/blog/ebook-cover-stretched (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com + www.barnesandnoble.com + help.kobo.com + kdp.amazon.com
+all CONNECT 403 via proxy this run; landing lane checked first per dispatch
+(Dec 16, landing pace 4, count 0) but no concrete Dec landing row —
+next-locale needs es GSC data, djvu a pdf still tool-gated (no djvu slug in
+tools.js, re-verified), es rows engineering-lane/route-gated (src/pages/es/
+holds only [slug].astro, re-verified)). The 2026-12-05 cover-stretched
+backup taken with both pre-conditions resolved: scope split recorded (the
+four cover/image posts keep absence / workflow / duplication / quality, the
+egress-gated cover-size row keeps store pixel claims — none made; this URL
+owns render-time geometry) and recurrence re-verified (MobileRead 2010–2023
+preserve-cover-aspect-ratio threads). Calibre CoverManager + SVG spec coords
+source fetched via raw.githubusercontent, quoted verbatim. All first-hand:
+stretchbook/meetbook pair measured in Chromium (0.75 / 1.333 vs 1.0), live
+cover-editor swap leaving the 831 B titlepage byte-identical, live validator
+passes, live epub-to-pdf drops the SVG-wrapped cover (2 pages, 0 images —
+engineering note in the map row). Standing backups re-recorded: "epub
+highlights lost after replacing a book" (help.kobo.com CONNECT 403
+re-verified, no device); "epub blockquote lost after conversion" (fresh
+candidate, recurrence seen this run — Literature & Latte ×3 + InDesign +
+Calibre launchpad — but dedup-risky vs epub-paragraph-indents +
+epub-italics-lost; needs a clean scope split before writing). The
+"ebook cover size" backup graduates to partially-consumed: this post now
+carries the no-store-claims shape guidance; only the store-dimension intent
+remains, still egress-gated.
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
