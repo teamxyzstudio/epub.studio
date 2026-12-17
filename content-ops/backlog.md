@@ -1172,6 +1172,37 @@ epub-italics-lost; needs a clean scope split before writing). The
 carries the no-store-claims shape guidance; only the store-dimension intent
 remains, still egress-gated.
 
+Mode B record (2026-12-17): "epub block quotes" written →
+/blog/epub-block-quotes (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com + www.barnesandnoble.com + help.kobo.com all CONNECT 403
+via proxy this run; landing lane checked first per dispatch (Dec 17, landing
+pace 4, count 0) but no concrete Dec landing row — next-locale needs es GSC
+data, djvu a pdf still tool-gated (no djvu slug in tools.js, re-verified),
+es rows engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). The 2026-12-16 blockquote backup taken with both
+pre-conditions resolved: recurrence re-verified this run (Literature &
+Latte compile threads across a decade, MobileRead calibre blockquote
+threads, Calibre Launchpad 1987011, Adobe InDesign community) and the
+dedup risk resolved by scope: epub-paragraph-indents keeps first-line
+indents + whitespace collapse, epub-italics-lost keeps inline emphasis,
+epub-smart-quotes keeps quote characters — this URL owns the block-level
+quotation and its three indent channels (characters / formatting /
+structure). Core proof all live: markdown > survives as real blockquote
+(multi-paragraph intact), Word Quote style + ruler indent both flatten to
+bare p (mammoth default map has no Quote mapping, code-verified), html
+blockquote survives while classed div + inline style are stripped;
+round-trip finding — epub-to-docx re-insets as direct formatting, adds
+italics the manuscript never had, fuses multi-paragraph quotes
+(htmlToBlocks textContent), and the second hop deletes the quote entirely.
+Standing backups re-recorded: "epub highlights lost after replacing a
+book" (help.kobo.com CONNECT 403 re-verified this run, no device);
+"toc not clickable / nav vs NCX" (still dedup-risky vs
+/blog/epub-table-of-contents-problems +
+/blog/epub-nested-table-of-contents — scope check hard before ever
+writing).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
