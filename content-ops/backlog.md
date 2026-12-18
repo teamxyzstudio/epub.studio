@@ -1203,6 +1203,36 @@ book" (help.kobo.com CONNECT 403 re-verified this run, no device);
 /blog/epub-nested-table-of-contents — scope check hard before ever
 writing).
 
+Mode B record (2026-12-18): "epub multiple authors" written →
+/blog/epub-multiple-authors (full gate/evidence record in keyword-map.csv;
+every assigned Dec row 36–39 shipped or gated this run, re-verified —
+37/38/39 shipped; 36 icloud-for-kindle egress-gated again: www.amazon.com +
+support.apple.com + www.barnesandnoble.com + help.kobo.com all CONNECT 403
+via proxy this run; landing lane checked first per dispatch (Dec 18, landing
+pace 5, count 0) but no concrete Dec landing row — next-locale needs es GSC
+data, djvu a pdf still tool-gated (no djvu slug in tools.js, re-verified),
+es rows engineering-lane/route-gated (src/pages/es/ holds only [slug].astro,
+re-verified)). Fresh mine: multi-author/contributor-credit family absent
+from keywords.csv feeds; recurrence WebSearch-verified (MobileRead
+multiple-dc:creator, Kobo first-author-only, translator-shown-as-author
+threads; idpf.org multiple-authors thread — hosts blocked, named not
+linked). Scope split recorded: epub-author-sort keeps filing/file-as,
+epub-shows-wrong-title keeps the display-name symptom, epub-series-metadata
+keeps grouping — this URL owns the credit layer (repeating dc:creator,
+document-order priority, dc:contributor + marc:relators trl/edt). Own-tool
+proof all live: hand-built duet.epub (two creators + translator refinement)
+passes the validator; editor prefill shows first creator only (read.js
+first-match, code-verified); editor edit rewrites creator01 only, leaves
+creator02 + contributor byte-untouched (setDcValue non-global regex);
+write.js born-single-creator with no contributor path. ENGINEERING NOTES in
+the map row: editMetadata never bumps dcterms:modified; no form field can
+add a second person. Standing backups re-recorded: "epub highlights lost
+after replacing a book" (help.kobo.com CONNECT 403 re-verified, no device);
+"toc not clickable / nav vs NCX" (still dedup-risky vs
+/blog/epub-table-of-contents-problems +
+/blog/epub-nested-table-of-contents — scope check hard before ever
+writing).
+
 ## Owned — refresh only (do not write new posts)
 
 | Question | Owned by | Action if revisited |
